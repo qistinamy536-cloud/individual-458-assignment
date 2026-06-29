@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>E-RESUME</title>
+    <style>
+        body {
+            font-family: 'Georgia';
+            margin: 0;
+            background-image: url(image/new\ background.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #ffffff;
+            font-family: 'Georgia';
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        header {
+            text-align: right;
+            padding: 40px;
+            background: linear-gradient(to bottom,#001a33, #00264d);
+            border-bottom: 3px solid #FFD700;
+            
+        }
+
+        .logo-img { 
+            width: 165px;
+            height: auto;
+            background-color: transparent; 
+            border: none;  
+            float: left; 
+            margin-top: -20px;
+            margin-bottom: -22px;
+            }
+            
+        
+        nav {
+            background-color: navy; /* Navy */
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; 
+            border-bottom: 3px solid #FFD700;
+            gap: 20px ;
+        }
+
+        nav a {
+            color: #FFD700; 
+            text-decoration: none;
+            margin: 0 12px; 
+            font-weight: bold;
+            font-size: 15px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff; 
+            text-shadow: 0 0 5px #FFD700;
+        }
+        
+        nav a:hover { color: #ffffff; text-shadow: 0 0 5px #FFD700; }
+
+        @keyframes float {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-10px); }
+            100% { transform: translateY(0px); }
+        }
+
+        main {
+            flex: 1;
+            max-width: 900px;
+            margin: 40px auto;
+            padding: 40px;
+            background:  rgba(0, 0, 0, 0.4) white;
+            border: 1px solid #FFD700;
+            backdrop-filter: blur(30px);
+            text-align: center;
+        }
+
+        .profile-img {
+            width: 250px; 
+            height: 290px; 
+            border-radius: 50%; 
+            border: 2px solid #ffffff; 
+            
+            
+            box-shadow: 0 0 20px 5px rgba(255, 255, 255, 0.6), 
+                        0 0 40px 10px rgba(255, 215, 0, 0.4); 
+            
+           
+            animation: float 4s ease-in-out infinite;
+        }
+            
+        .box { 
+            background: rgba(255, 255, 255, 0.05); 
+            padding: 14px; 
+            animation: float 3s ease-in-out infinite; 
+            max-width: 100%;
+            margin: auto;
+            margin-left: 20px;
+            border-left: 3px solid #FFD700;
+        }
+        
+        .content-box h2{
+            font-family: 'Playfair Display'; 
+            color: #FFD700; 
+            font-size: 24px; 
+            text-align: center; 
+            font-style: italic; 
+            letter-spacing: 3px; 
+            margin-bottom: 25px;
+            margin-top: 10px;
+        }
+
+
+        .about-content-wrapper {
+            display: flex; 
+            flex-direction: row; 
+            align-items: flex-start; 
+            gap: 30px; 
+            margin-top: 30px;
+        }
+
+        .info-grid {
+            flex: 1; 
+            display: grid;
+            grid-template-columns: 1fr; 
+            gap: 25px;
+            margin-top: 90px;
+        }
+
+        .video-side {
+            flex: 1; 
+            margin-right: -410px;
+            margin-top: -200px}
+
+        .video-side video {
+            width: 400px;            
+            max-width: 230px;       
+            height: auto;            
+            object-fit: contain;     
+            display: block;          
+            margin: 0 auto;         
+        }
+        
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            font-style: italic;
+        }
+      
+
+    </style>
+</head>
+    
+
+    <body>
+
+    <header>
+        <a href="student.html">
+        <img src="image/new logo.png" class="logo-img" alt="Logo">
+       
+</a>
+
+    <div class="website-name">
+         <h1>NUR QISTINA</h1>
+     </div>
+
+    </header>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="careerobjective.html">CAREER OBJECTIVE</a>
+        <a href="aboutme.html" style="color:#fff">ABOUT ME</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="certificates.html">CERTIFICATES</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+
+<br>
+<br>
+<br>
+
+
+<main>
+  
+
+<br>
+<br>
+<br>
+
+        <img src="image/qisqis.jpeg" class="profile-img" alt="Profile">
+    
+<br>
+<br>
+<br>
+<div>
+
+    <div class="content-box">
+        <h2>ABOUT ME</h2>
+       
+        <p style="line-height: 1.8; max-width: 700px; margin: 0 auto 30px;">
+            Hello! My name is NUR QISTINA BINTI MOHD YUSOFF. Currently, I am a 21-years-old student pursuing my studies in
+            BACHELOR OF INFORMATION SCIENCE (HONS) INFORMATION CONTENT MANAGEMENT at Universiti Technologi MARA (UiTM).
+            I've always been someone who believes that life is a continuous journye of discovery. I am naturally curious,
+            a detail oriented person who finds joy in learning new things and improving myself every single day. I believe 
+            that with the right mindset and a positive attitude, any challenge can be turned into a great opportunity for growth.
+
+        </p></div>
+
+ 
+
+        <div class="info-grid">
+            <div class="box"><strong>NAME:</strong> Nur Qistina Binti Mohd Yusoff</div>
+            <div class="box"><strong>LOCATION:</strong> Malaysia</div>
+            <div class="box"><strong>E-MAIL:</strong> qistinamy536@gmail.com</div>
+           
+       </div>
+
+       <div class="video-side">
+        <video controls>
+            <source src="video/video resume.mp4" type="video/mp4">
+        </video></div></section>
+    </div>
+
+</div>
+    </main>
+    
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+    
+    <footer>&copy; 2026 Nur Qistina. All Rights Reserved. Crafted with Passion.</footer>
+
+</body>
+</html>

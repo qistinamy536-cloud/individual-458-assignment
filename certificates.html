@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>E-RESUME</title>
+   
+    <style>
+        body {
+            font-family: 'Georgia';
+            margin: 0;
+            background-image: url(image/new\ background.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #ffffff;
+            font-family: 'Georgia';
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+    
+        
+        header {
+            text-align: right;
+            padding: 40px;
+            background: linear-gradient(to bottom, #001a33, #00264d);
+            border-bottom: 3px solid #FFD700;
+        }
+
+        .logo-img { 
+            width: 165px;
+            height: auto;
+            background-color: transparent; 
+            border: none;  
+            float: left; 
+            margin-top: -20px;
+            margin-bottom: -22px;
+            }
+            
+        nav {
+            background-color: #000080; 
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; 
+            border-bottom: 3px solid #FFD700;
+            gap: 20px ;
+        }
+
+        nav a {
+            color: #FFD700; 
+            text-decoration: none;
+            margin: 0 12px; 
+            font-weight: bold;
+            font-size: 15px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff; 
+            text-shadow: 0 0 5px #FFD700;
+        }
+       
+        .container {
+            display: flex;
+            flex-wrap: wrap;        
+            justify-content: center;
+            column-gap: 200px;
+            row-gap: 70px;
+            padding: 30px;
+            max-width: 800px;       
+            margin: auto;
+            margin-top: auto;
+        }
+
+        .cert-wrapper {
+            width: 300px;           
+            text-align: center;
+        }
+        .bottom-center {
+            flex-basis: 100%;      
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin-top: -50px;     
+        }
+
+        .bottom-center .cert-card3 {
+            width: 580px;           
+            height: 320px;         
+        }
+
+        .cert-wrapper img {
+            width: 100%;
+            height: auto;
+            border: 5px solid white;
+        }
+            
+            
+        .modal {
+            display: flex;         
+            justify-content: center;
+            align-items: center;     
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            
+        }
+
+        .modal-content {
+            max-width: 80%; 
+            max-height: 80%;
+            margin: auto;
+        }
+
+        .modal img {
+            max-width: 90%;   
+            max-height: 90%;  
+            object-fit: contain; 
+            cursor: pointer;
+        }
+
+         footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            font-style: italic;
+        }
+      
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <a href="student.html">
+        <img src="image/new logo.png" class="logo-img" alt="Logo">
+       
+</a>
+
+    <div class="website-name">
+         <h1>NUR QISTINA</h1>
+     </div>
+
+    </header>
+    
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="careerobjective.html">CAREER OBJECTIVE</a>
+        <a href="aboutme.html">ABOUT ME</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="certificates.html" style="color:#fff">CERTIFICATES</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+<br>
+<br>
+<br>
+
+
+<div class="container">
+
+    <div class="cert-wrapper">
+        <div class="cert-card" onclick="openModal('image/result muet.jpeg')">
+            <img src="image/result muet.jpeg" alt="Certificate 1">
+        </div>
+        <p>Malaysian University English Test (MUET) Result</p>
+    </div>
+    
+    
+    <div class="cert-wrapper">
+        <div class="cert-card" onclick="openModal('image/certificate 2.jpeg')">
+            <img src="image/certificate 2.jpeg" alt="Certificate 2">
+        </div>
+        <p>Certificate of Appreciation: ICAN Week 5.0</p>
+    </div>
+
+    
+    <div class="cert-wrapper">
+        <div class="cert-card3" onclick="openModal('image/new certificate.jpeg')">
+            <img src="image/new certificate.jpeg" alt="Certificate 3">
+        </div>
+        <p>Certificate of Participation: Walk with Art Program</p>
+    </div>
+</div>
+    
+
+    <div id="myModal" class="modal" onclick="closeModal()">
+        <img id="modalImg" src="">
+    </div>
+
+    <script>
+        function openModal(src) {
+            console.log("Klik pada gambar: " + src); 
+            var modal = document.getElementById("myModal");
+            var modalImg = document.getElementById("modalImg");
+            
+            modal.style.display = "flex"; 
+            modalImg.src = src;          
+        }
+        
+        function closeModal() {
+            document.getElementById("myModal").style.display = "none"; 
+        }
+    </script>
+
+
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+    
+    <footer>&copy; 2026 Nur Qistina. All Rights Reserved. Crafted with Passion.</footer>
+
+</body>
+</html>

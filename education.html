@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>E-RESUME</title>
+    <style>
+        body {
+            font-family: 'Georgia';
+            margin: 0;
+            background-image: url(image/new\ background.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #ffffff;
+            font-family: 'Georgia';
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+        header {
+            text-align: right;
+            padding: 40px;
+            background: linear-gradient(to bottom, #001a33, #00264d);
+            border-bottom: 3px solid #FFD700;
+            
+        }
+
+        .logo-img { 
+            width: 165px;
+            height: auto;
+            background-color: transparent; 
+            border: none;  
+            float: left; 
+            margin-top: -20px;
+            margin-bottom: -22px;
+            }
+            
+            
+        
+        nav {
+            background-color: #000080; 
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; 
+            border-bottom: 3px solid #FFD700;
+            gap: 20px ;
+        }
+
+        nav a {
+            color: #FFD700; 
+            text-decoration: none;
+            margin: 0 12px; 
+            font-weight: bold;
+            font-size: 15px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #ffffff; 
+            text-shadow: 0 0 5px #FFD700;
+        }
+
+        .container {
+            flex: 1;
+            max-width: 800px;
+            margin: 40px auto;
+            width: 90%;
+            text-align: center;
+        }
+
+
+        .education-block {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(45px);
+            padding: 50px;
+            margin-bottom: 20px;
+            border-radius: 15px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: 0.4s;
+            animation: fadeIn 0.8s ease-in-out;
+            margin-top: 40px;
+            
+        }
+
+        .education-block:hover {
+            background: rgba(255, 255, 255, 0.2);
+            transform: scale(1.02);
+            border-color: #FFD700;
+        }
+
+        .education-block h3 { margin: 0 0 10px 0; color: #FFD700; }
+        .education-block span { font-size: 0.9em; color: #ddd; }
+
+                /* Animasi */
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .edu-logo1{
+        width: 180px;       
+        height: 180px;     
+        object-fit: contain;
+        float: right;       
+        margin-right: 20px;
+        margin-bottom: 50px;
+        margin-top: -30px;
+        }
+
+        .edu-logo2{
+        width: 163px;       
+        height: 163px;     
+        object-fit: contain;
+        float: right;       
+        margin-right: 33px;
+        margin-bottom: 50px;
+        margin-top: -40px;
+        }
+
+        footer {
+           text-align: center;
+           padding: 20px;
+           background: rgba(0, 0, 0, 0.5);
+           color: white;
+           font-style: italic;
+       }
+      
+ 
+    </style>
+
+
+    <body>
+
+    <header>
+        <a href="student.html">
+        <img src="image/new logo.png" class="logo-img" alt="Logo">
+       
+</a>
+
+    <div class="website-name">
+         <h1>NUR QISTINA</h1>
+     </div>
+
+    </header>
+
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="careerobjective.html">CAREER OBJECTIVE</a>
+        <a href="aboutme.html">ABOUT ME</a>
+        <a href="education.html" style="color:#fff">EDUCATION</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="certificates.html">CERTIFICATES</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="contact.html">CONTACT</a>
+    </nav>
+
+<br>
+<br>
+<br>
+    <main>
+          <main class="container">
+        
+        
+        <section class="education-block">
+            <img src="image/Logo_UiTM-removebg-preview.png" alt="Logo" class="edu-logo1">
+            <h3>Bachelor Of Information Science (Hons.) Information Content Management</h3>
+            <p>Universiti Teknologi MARA (UiTM) | 2025 - Now</p>
+            <span>Puncak Perdana Campus, Shah Alam, Selangor</span>
+        </section>
+
+        <section class="education-block">
+            <img src="image/logo_SMK_SRI_GUNUNG-removebg-preview.png" alt="Logo" class="edu-logo2">
+            <h3>Sijil Tinggi Persekolahan Malaysia (STPM)</h3>
+            <p>SMK Sri Gunung | 2023 - 2025</p>
+            <span>Bachok, Kelantan</span>
+        </section>
+
+        <section class="education-block">
+             <img src="image/logo_SMK_SRI_GUNUNG-removebg-preview.png" alt="Logo" class="edu-logo2">
+            <h3>Sijil Pelajaran Malaysia (SPM)</h3>
+            <p>SMK Sri Gunung | 2018 - 2022</p>
+            <span>Bachok, Kelantan</span>
+        </section>
+    </main>
+        
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+    
+    <footer>&copy; 2026 Nur Qistina. All Rights Reserved. Crafted with Passion.</footer>
+
+</body>
+</html>

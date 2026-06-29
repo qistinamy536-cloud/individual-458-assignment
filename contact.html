@@ -1,0 +1,304 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+    <meta charset="UTF-8">
+    <title>E-RESUME</title>
+    <head>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        :root {
+            --gold: #FFD700;
+            --navy: #000080;
+        }
+        body {
+            margin: 0;
+            background-image: url(image/new\ background.jpg);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            background-attachment: fixed;
+            color: #ffffff;
+            font-family: 'Georgia';
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+        }
+        
+
+        header {
+            text-align: right;
+            padding: 40px;
+            background: linear-gradient(to bottom, #001a33, #00264d);
+            border-bottom: 3px solid #FFD700;
+        
+        }
+        
+        .logo-img { 
+            width: 165px;
+            height: auto;
+            background-color: transparent; 
+            border: none;  
+            float: left; 
+            margin-top: -20px;
+            margin-bottom: -22px;
+            }
+        
+        nav {
+            background-color: #000080; 
+            padding: 15px 0;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap; 
+            border-bottom: 3px solid #FFD700;
+            gap: 20px ;
+        }
+
+        nav a {
+            color: #FFD700; 
+            text-decoration: none;
+            margin: 0 12px; 
+            font-weight: bold;
+            font-size: 15px;
+            text-transform: uppercase;
+            transition: 0.3s;
+        }
+           
+        nav a:hover {
+            color: #ffffff; 
+            text-shadow: 0 0 5px #FFD700;
+        }
+        
+        .main-layout {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 50px;
+            padding: 50px;
+            flex: 1;
+            flex-wrap: wrap;
+        }
+        .content-wrapper {
+            display: flex;
+            flex-wrap: wrap; 
+            justify-content: center;
+            gap: 30px;
+            align-items: flex-start;
+    
+        }
+                
+        .box {
+            width: 400px;
+            padding: 40px;
+            background: rgba(255, 255, 255, 0.05);
+            backdrop-filter: blur(15px); 
+            border: 1px solid rgba(255, 215, 0, 0.3); 
+            border-radius: 30px; 
+            text-align: center;
+            transition: all 0.5s ease;
+            position: relative;
+            overflow: hidden;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.5), inset 0 0 10px rgba(255, 255, 255, 0.1);
+            
+        }
+
+
+        .box::before {
+            content: "";
+            position: absolute;
+            top: -50%; left: -50%; width: 200%; height: 300%;
+            background: radial-gradient(circle, rgba(255,215,0,0.1), transparent);
+            animation: rotate 10s linear infinite;
+        }
+
+        @keyframes rotate {
+            from { transform: rotate(0deg); }
+            to { transform: rotate(360deg); }
+        }
+        @keyframes terapung {
+            0% { transform: translateY(0px); }
+            50% { transform: translateY(-15px); } 
+            100% { transform: translateY(0px); }
+        }
+
+
+        .box {
+            animation: terapung 4s ease-in-out infinite; 
+            margin-top: 130px;
+        }
+
+        h2 { 
+            color: #FFD700; 
+            margin-bottom: 20px; 
+            font-family: 'Playfair Display'; 
+            font-style: italic; }
+
+      
+      
+        @keyframes float { 0% { transform: translateY(0px); } 50% { transform: translateY(-10px); } 100% { transform: translateY(0px); } }
+
+        h2 { font-family: 'Playfair Display'; color: var(--gold); margin-bottom: 30px; letter-spacing: 3px; }
+
+
+        .social-icons a {
+           font-size: 35px;
+           margin:  10px 25px;
+           transition: 0.3s;
+           text-decoration: none;
+           display: inline-block;
+           cursor: pointer;
+           pointer-events:auto;
+           position: relative;
+           z-index: 999;
+           
+        }
+
+        .social-icons a:hover {
+           transform: translateY(-8px) scale(1.2);
+           filter: drop-shadow(0 0 5px rgba(255, 255, 255, 0.5));
+        }
+
+        .form-container {
+            background-color: navy; 
+            border: 2px solid white;      
+            padding: 30px;                
+            border-radius: 20px;          
+            max-width: 400px;             
+            margin: 50px auto;      
+            height: 450px;      
+        }
+
+        
+        .form-container textarea {
+            width: 100%;
+            margin-bottom: 70px;
+            margin-top: 30px;
+            padding: 10px;
+            border: none;
+            border-radius: 8px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+        }
+
+        .form-container input{
+            width: 100%;
+            margin-bottom: 10px;
+            margin-top: 25px;
+            padding: 17px;
+            border: none;
+            border-radius: 8px;
+            box-sizing: border-box;
+            background-color: #ffffff;
+        }
+
+        .form-container button {
+            width: 100%;
+            padding: 12px;
+            background-color: #ffc107; 
+            border: none;
+            border-radius: 8px;
+            cursor: pointer;
+            font-weight: bold;
+            margin-top: -10px;
+        }
+       
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.5);
+            color: white;
+            font-style: italic;
+        }
+      
+
+    </style>
+    </head>
+    <body>
+        
+    <header>
+        <a href="student.html">
+        <img src="image/new logo.png" class="logo-img" alt="Logo">
+       
+</a>
+
+    <div class="website-name">
+         <h1>NUR QISTINA</h1>
+     </div>
+
+    </header>
+    
+    <nav>
+        <a href="index.html">HOME</a>
+        <a href="careerobjective.html">CAREER OBJECTIVE</a>
+        <a href="aboutme.html">ABOUT ME</a>
+        <a href="education.html">EDUCATION</a>
+        <a href="skills.html">SKILLS</a>
+        <a href="certificates.html">CERTIFICATES</a>
+        <a href="experience.html">EXPERIENCE</a>
+        <a href="contact.html" style="color: #fff;">CONTACT</a>
+    </nav>
+<br>
+<br>
+<br>
+
+
+
+    <main class="main-layout">
+
+      <div class="content-wrapper">
+        <section class="box">
+            <h2>GET IN TOUCH</h2>
+            <p>Ready to discuss new opportunities?</p>
+            <div style="margin: 40px 0;">
+                <p>📧 qistinamy536@gmail.com</p>
+                <p>📱 011-28937573</p>
+            </div>
+
+        <div class="social-icons">
+           <a href="https://www.facebook.com/share/1BQGakkm9g/" target="_blank">
+             <img src="image/FaceBook.jpg" alt="Facebook" style="width: 40px; height: 40px; border-radius: 50%;"></a>
+           
+           <a href="https://www.instagram.com/tina.my6?igsh=cDFvZ3lwM2VtbmV2" target="_blank">
+              <img src="image/new logo ig.jpg" alt="Instagram" style="width: 40px; height: 40px; border-radius: 50%;"></a>
+           
+           <a href="https://www.linkedin.com/in/qistina-my-2737aa418?utm_source=share_via&utm_content=profile&utm_medium=member_android"  target="_blank">
+             <img src="image/linkedln.webp" alt="Gmail" style="width: 40px; height: 40px; border-radius: 50%;"></a>
+         </div></section>
+        
+         <div class="form-container input, form-container textarea">
+            <form action="https://formsubmit.co/qistinamy536@gmail.com" method="POST">
+            <input type="text" name="Name" placeholder="Your Name" required>
+            <input type="email" name="Email" placeholder="Your Email"  required>
+            <textarea name="Message" placeholder="Message" rows="9" required></textarea>
+            <button type="submit">SEND</button>
+            </form>
+         </div>
+    </main>
+            
+    
+
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+
+
+
+    <footer>&copy; 2026 Nur Qistina. All Rights Reserved. Crafted with Passion.</footer>
+
+</body>
+</html>
